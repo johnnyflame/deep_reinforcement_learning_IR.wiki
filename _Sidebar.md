@@ -1,1 +1,1 @@
-Notes, concept and resources for Reinforcement Learning.
+# Reinforcement Learning
